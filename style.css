@@ -97,7 +97,7 @@ footer .wrap{padding-block:72px 48px;display:flex;flex-wrap:wrap;gap:32px 56px;a
 footer .mail{display:inline-block;margin-top:14px;padding:8px 0;font-size:21px}
 .soc{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:17px}.soc a{padding:10px 0;color:var(--soft)}.soc a:hover{color:var(--ink)}
 .seen{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 28px;margin-top:40px}
-.seen a,.seen div{display:block;color:var(--ink);text-decoration:none}.seen img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:18px}.seen h3{font-size:20px;letter-spacing:-.015em;margin:16px 0 4px}.seen p{color:var(--soft)}.seen a:hover h3{color:var(--red)}
+.seen a,.seen div{display:block;color:var(--ink);text-decoration:none}.seen img{width:100%;background:var(--card);aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:18px}.seen h3{font-size:20px;letter-spacing:-.015em;margin:16px 0 4px}.seen p{color:var(--soft)}.seen a:hover h3{color:var(--red)}
 .shot{display:block;margin:6px 0}.shot img{width:100%;border-radius:18px;margin-bottom:10px}
 /* inner pages */
 .title{padding-block:64px 56px;display:flex;flex-direction:column;gap:20px;align-items:flex-start}.title h1{max-width:15em}
