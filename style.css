@@ -82,11 +82,14 @@ img{display:block;max-width:100%;height:auto}
 .faq{display:flex;flex-direction:column;gap:32px}.faq h3{font-size:22px;letter-spacing:-.015em;margin-bottom:6px}.faq p{color:var(--soft)}
 .jobs{list-style:none;border-bottom:1px solid var(--line)}
 .jobs li{display:flex;flex-wrap:wrap;gap:4px 32px;border-top:1px solid var(--line);padding:22px 0}.jobs li>span{flex:0 0 130px;color:var(--mute)}.jobs div{flex:1 1 260px}.jobs h3{font-size:21px;letter-spacing:-.015em}.jobs p{color:var(--soft)}
-.me{border-radius:22px;width:100%;max-width:400px}
+.me{border-radius:22px;width:100%;max-width:480px}
 footer{border-top:1px solid #E3DFDC}
 footer .wrap{padding-block:72px 48px;display:flex;flex-wrap:wrap;gap:32px 56px;align-items:end}footer .wrap>div:first-child{flex:1 1 400px}
 footer .mail{display:inline-block;margin-top:14px;padding:8px 0;font-size:21px}
 .soc{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:17px}.soc a{padding:10px 0;color:var(--soft)}.soc a:hover{color:var(--ink)}
+.seen{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:36px 28px;margin-top:40px}
+.seen a,.seen div{display:block;color:var(--ink);text-decoration:none}.seen img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:18px}.seen h3{font-size:20px;letter-spacing:-.015em;margin:16px 0 4px}.seen p{color:var(--soft)}.seen a:hover h3{color:var(--red)}
+.shot{display:block;margin:6px 0}.shot img{width:100%;border-radius:18px;margin-bottom:10px}
 /* inner pages */
 .title{padding-block:64px 56px;display:flex;flex-direction:column;gap:20px;align-items:flex-start}.title h1{max-width:15em}
 .cat{padding:6px 0;font-size:17px;font-weight:500}
