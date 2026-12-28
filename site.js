@@ -43,3 +43,16 @@ if (pop) {
   addEventListener('scroll', check, { passive: true });
   check();
 }
+
+// Videos in articles: load the YouTube player only when someone presses play
+document.querySelectorAll('[data-yt]').forEach((a) => a.addEventListener('click', (ev) => {
+  if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+  ev.preventDefault();
+  const f = document.createElement('iframe');
+  f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1`;
+  f.title = a.getAttribute('aria-label').replace('Play video: ', '');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  a.replaceWith(f);
+}));
